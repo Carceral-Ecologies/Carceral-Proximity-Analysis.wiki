@@ -11,13 +11,13 @@ I will provide examples of all of these issues in real world datasets over the c
 ## When we can't represent issues because certain values in the data are missing
 
 # Inaccurate data 
-## When we can't represent issues because they have been misreported (perhaps due to data entry issues, or incentives to misreport data
+## When we can't represent issues because they have been misreported (perhaps due to data entry issues, or incentives to misreport data)
 
 # Semantics Issues 
 ## When we can't represent issues because they are precluded by definitions
 
 # Categorization Issues 
-## When we can't represent issues because they are outside the bounds of categorization schemas or encoded by politically charged categorization schemas
+## When we can't represent issues because they are outside the bounds of categorization schemas or encoded by poorly defined categorization schemas
 
 # Sampling Issues 
 ## When we can't represent issues because the sample size is too small or non-representative of a population
