@@ -5,17 +5,24 @@ Below we will document issues of data quality that emerge in analysis, and refle
 4. A reflection on why the data quality issue may have arisen
 5. Predictions on how the issue may impact future calculations and measurements
 
-# Missing data (when we can't represent issues because certain values in the data are missing)
+# Missing data 
+## When we can't represent issues because certain values in the data are missing
+
 * capacity in hospitals
 
-# Semantics Issues (when we can't represent issues because they are precluded by definitions)
+# Semantics Issues 
+## When we can't represent issues because they are precluded by definitions
 
-# Categorization Issues (when we can't represent issues because they are outside the bounds of categorization schemas or encoded by politically charged categorization schemas)
+# Categorization Issues 
+## When we can't represent issues because they are outside the bounds of categorization schemas or encoded by politically charged categorization schemas
 
-# Sampling Issues (when we can't represent issues because the sample size is too small or non-representative of a population)
+# Sampling Issues 
+When we can't represent issues because the sample size is too small or non-representative of a population
 
-# Standardization Issues (when we can't represent issues because different observations in the data are being reported according to different standards)
+# Standardization Issues 
+## When we can't represent issues because different observations in the data are being reported according to different standards
 
-# Heterogeneity Issues (when we can't represent issues because standards have glossed over local specificity - likely to be overlap with semantics issues)
+# Heterogeneity Issues 
+## When we can't represent issues because standards have glossed over local specificity - likely to be overlap with semantics issues
 
 ... we will keep growing this list!
