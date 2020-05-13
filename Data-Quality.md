@@ -8,7 +8,8 @@ Below we will document issues of data quality that emerge in analysis, and refle
 # Missing data 
 ## When we can't represent issues because certain values in the data are missing
 
-* capacity in hospitals
+# Inaccurate data 
+## When we can't represent issues because they have been misreported (perhaps due to data entry issues, or incentives to misreport data
 
 # Semantics Issues 
 ## When we can't represent issues because they are precluded by definitions
@@ -24,5 +25,8 @@ When we can't represent issues because the sample size is too small or non-repre
 
 # Heterogeneity Issues 
 ## When we can't represent issues because standards have glossed over local specificity - likely to be overlap with semantics issues
+
+# Aggregation Issues 
+## When we can't represent issues because data has been aggregated at too broad a scale or into categories that are incommensurate with other data
 
 ... we will keep growing this list!
