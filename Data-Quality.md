@@ -1,0 +1,21 @@
+Below we will document issues of data quality that emerge in analysis, and reflect on the political and institutional contexts from which these data quality issues arise. This may serve as the foundation for research articles examining the role of sociopolitical forces in mediating how data gets configured to address complex problems. We can treat this wiki like a data field journal, and thus each entry should have its own metadata. Entries should include:
+1. The date the issue was discovered
+2. The team/names of the individuals that discovered the issue
+3. A description of the data quality issue
+4. A reflection on why the data quality issue may have arisen
+5. Predictions on how the issue may impact future calculations and measurements
+
+# Missing data (when we can't represent issues because certain values in the data are missing)
+* capacity in hospitals
+
+# Semantics Issues (when we can't represent issues because they are precluded by definitions)
+
+# Categorization Issues (when we can't represent issues because they are outside the bounds of categorization schemas or encoded by politically charged categorization schemas)
+
+# Sampling Issues (when we can't represent issues because the sample size is too small or non-representative of a population)
+
+# Standardization Issues (when we can't represent issues because different observations in the data are being reported according to different standards)
+
+# Heterogeneity Issues (when we can't represent issues because standards have glossed over local specificity - likely to be overlap with semantics issues)
+
+... we will keep growing this list!
